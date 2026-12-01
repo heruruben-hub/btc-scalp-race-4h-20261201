@@ -11,8 +11,8 @@ price keeps oscillating a few basis points around a fast moving average.
 This bot buys small dips and sells each slice on a small bounce:
 
 - Watch the EMA over the last 10 closes. When the close is at least
-  **3 bps below** that EMA, buy one **$100 slice** of cbBTC.
-- Sell a slice as soon as the close is **25 bps above** the price that
+  **5 bps below** that EMA, buy one **$100 slice** of cbBTC.
+- Sell a slice as soon as the close is **30 bps above** the price that
   slice actually filled at. No stop loss: a slice that never bounces is
   held to the end of the window, when the harness flattens everything.
 - At most **10 slices** open at once, so the bot is never more than fully
@@ -26,8 +26,8 @@ pays about 15 bps. Trading often is what the race's 20-trade bar asks for.
 
 | | |
 |---|---|
-| Net PnL | about **+$18** |
-| Trades | about **220** |
+| Net PnL | about **+$17** |
+| Trades | about **180** |
 | Max drawdown | about **3%** |
 
 Neighbouring settings (dip 2–8 bps, take 20–50 bps, EMA span 5–20) all
